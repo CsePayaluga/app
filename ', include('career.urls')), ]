@@ -1,0 +1,10 @@
+# career/admin.py
+from django.contrib import admin
+from .models import UserProfile, CareerPath, CareerMatch
+
+admin.site.register(UserProfile)
+admin.site.register(CareerPath)
+admin.site.register(CareerMatch)
+python manage.py makemigrations
+python manage.py migrate
+python manage.py runserver
